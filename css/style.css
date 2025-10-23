@@ -55,7 +55,7 @@
 
 .carousel-caption h5 {
     font-size: 50px;
-    margin-bottom: 30px; /* espacio entre título y botones */
+    margin-bottom: 30px; 
 }
 
 .carousel-caption .badgeverde {
@@ -66,11 +66,8 @@
     height: 45px;
     display: inline-block;
     line-height: 45px;
-    /* centra el texto verticalmente */
     text-align: center;
-    /* centra el texto horizontalmente */
     margin: 0px 5px 0px 0px;
-    /* espacio entre los dos */
 }
 
 .carousel-caption .badgenaranja {
@@ -81,11 +78,8 @@
     height: 45px;
     display: inline-block;
     line-height: 45px;
-    /* centra el texto verticalmente */
     text-align: center;
-    /* centra el texto horizontalmente */
     margin: 0px 5px 0px 0px;
-    /* espacio entre los dos */
 }
 
 .principalcontainer {
@@ -98,7 +92,6 @@
     width: 300px;
     height: 300px;
     margin-top: 50px;
-    /*Baja la imagen, el bottom da espacio con lo que hay abajo*/
     margin-right: 100px;
 }
 
@@ -116,7 +109,7 @@
     color: white;
     background-color: #3CB815;
     border-radius: 35px;
-    padding: 15px 35px; /* aumenta el tamaño visual */
+    padding: 15px 35px;
     text-decoration: none;
     margin-top: 20px;
 }
@@ -149,7 +142,6 @@
     padding: 10px;
 }
 
-/* Contenedor del header y los botones */
 .sectioncontainer {
     display: flex;
     justify-content: flex-start;
@@ -168,7 +160,6 @@
     margin-top: 75px;
 }
 
-/* Estilo de la lista como “botones” */
 ul.listabotones {
     display: flex;
     gap: 10px;
@@ -243,10 +234,10 @@ ul.listabotones li .otrosbotones:hover{
     background-color: #3CB815;
     color: white;
     padding: 70px;
-    display: flex; /* usamos Flexbox */
-    justify-content: space-between; /* texto a la izq, botón a la der */
-    align-items: center; /* centra verticalmente el botón */
-    gap: 40px; /* espacio entre texto y botón */
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    gap: 40px; 
 }
 
 .containernuestrasfincas {
@@ -258,7 +249,7 @@ ul.listabotones li .otrosbotones:hover{
     width: 140px;
     height: 50px;
     border-radius: 40px;
-    display: flex; /* centra el texto del botón */
+    display: flex; 
     justify-content: center;
     align-items: center;
     margin-right: 80px;
@@ -273,7 +264,7 @@ ul.listabotones li .otrosbotones:hover{
     background-color: #111111;
     display: flex;
     justify-content: space-between;
-    align-items: flex-start; /* alinea el contenido arriba */
+    align-items: flex-start; 
     padding: 40px 40px;
     gap: 40px;
 }
@@ -286,23 +277,20 @@ ul.listabotones li .otrosbotones:hover{
 }
 
 .containerfooter>div {
-    min-width: 250px; /* evita que se achiquen demasiado */
+    min-width: 250px; 
     display: flex;
-    flex-direction: column;  /* para alinear título y texto verticalmente */
-    align-items: flex-start; /* cada columna ocupa el mismo ancho */
+    flex-direction: column; 
+    align-items: flex-start; 
 }
 
-/* Logo + descripción */
 .textofooter h1 {
     margin-bottom: 10px;
 }
 
-/* Dirección */
 .direccion h4 {
     margin-bottom: 10px;
 }
 
-/* Accesos rápidos */
 .accesosrapidos {
     align-items: flex-start;
 }
@@ -317,7 +305,6 @@ ul.listabotones li .otrosbotones:hover{
     text-decoration: none;
     margin-bottom: 5px;
     padding-left: 0;
-    /* elimina padding de .btn-link */
 }
 
 .accesosrapidos a:hover {
@@ -335,4 +322,134 @@ ul.listabotones li .otrosbotones:hover{
 
 .containerfooter p {
     color: #6f6f6f;
+}
+
+/*responsivo*/
+/* Para tablets y pantallas medianas */
+@media (max-width: 992px) {
+    .carousel-caption.d-none {
+        display: block !important;
+        text-align: left;
+        left: 15% !important;
+        transform: translateX(0) !important;
+        bottom: 30% !important;
+        padding: 0 10px;
+    }
+
+    .carousel-caption.d-none h5 {
+        font-size: 18px; 
+        margin-bottom: 8px;
+    }
+
+    .carousel-caption.d-none p {
+        font-size: 12px; 
+    }
+
+    .carousel-caption.d-none .badgeverde,
+    .carousel-caption.d-none .badgenaranja {
+        width: 35%;
+        height: 30px;
+        line-height: 30px;
+        font-size: 11px; 
+        display: inline-block;
+        margin-right: 5px;
+    }
+
+    .containermejoresfrutas {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+        margin: 40px 0;
+    }
+
+    .mejoresfrutasimg img {
+        margin-right: 0;
+        width: 180px; 
+        height: 180px;
+    }
+
+    .linkmejoresfrutas {
+        padding: 8px 20px; 
+    }
+
+    .containercaracteristicas {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .containercaracteristica {
+        flex: 1 1 100%;
+    }
+
+    .tarjetas {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .tarjeta img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+
+    .precio {
+        padding: 15px; 
+    }
+
+    .nuestrasfincas {
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: left;
+        gap: 15px;
+        padding: 40px 15px;
+    }
+
+    .ingresarnuestrasfincas {
+        margin-right: 0;
+        width: 120px; 
+        height: 45px;
+    }
+
+    .containerfooter {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 25px;
+        padding: 25px 15px;
+    }
+
+    .containerfooter>div {
+        min-width: auto;
+    }
+}
+
+/* Responsivo extra pequeño */
+@media (max-width: 576px) {
+    .carousel-caption h5 {
+        font-size: 16px;
+    }
+
+    .carousel-caption p {
+        font-size: 11px;
+    }
+
+    .carousel-caption .badgeverde,
+    .carousel-caption .badgenaranja {
+        width: 48%;
+        height: 28px;
+        line-height: 28px;
+        font-size: 10px;
+    }
+
+    .section-header-productos {
+        padding-left: 15px;
+        text-align: center;
+    }
+
+    .contenedorbotones {
+        margin-left: 0;
+        margin-top: 15px;
+        text-align: center;
+    }
 }
