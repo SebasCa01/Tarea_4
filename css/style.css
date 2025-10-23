@@ -1,0 +1,338 @@
+/********** Template CSS **********/
+:root {
+    --primary: #3CB815;
+    --secondary: #F65005;
+    --light: #F7F8FC;
+    --dark: #111111;
+}
+
+
+/*** Section Header ***/
+.section-header {
+    position: relative;
+    padding-top: 25px;
+}
+
+.section-header::before {
+    position: absolute;
+    content: "";
+    width: 60px;
+    height: 2px;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--primary);
+}
+
+.section-header::after {
+    position: absolute;
+    content: "";
+    width: 90px;
+    height: 2px;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--secondary);
+}
+
+.section-header.text-start::before,
+.section-header.text-start::after {
+    left: 0;
+    transform: translateX(0);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.carousel-caption {
+    bottom: 45%;
+    left: 15%;
+    text-align: left;
+}
+
+.carousel-caption h5 {
+    font-size: 50px;
+    margin-bottom: 30px; /* espacio entre título y botones */
+}
+
+.carousel-caption .badgeverde {
+    color: white;
+    background-color: #3CB815;
+    border-radius: 35px;
+    width: 15%;
+    height: 45px;
+    display: inline-block;
+    line-height: 45px;
+    /* centra el texto verticalmente */
+    text-align: center;
+    /* centra el texto horizontalmente */
+    margin: 0px 5px 0px 0px;
+    /* espacio entre los dos */
+}
+
+.carousel-caption .badgenaranja {
+    color: white;
+    background-color: #F65005;
+    border-radius: 35px;
+    width: 15%;
+    height: 45px;
+    display: inline-block;
+    line-height: 45px;
+    /* centra el texto verticalmente */
+    text-align: center;
+    /* centra el texto horizontalmente */
+    margin: 0px 5px 0px 0px;
+    /* espacio entre los dos */
+}
+
+.principalcontainer {
+    display: flex;
+    justify-content: center;
+}
+
+.mejoresfrutasimg img {
+    border-radius: 50%;
+    width: 300px;
+    height: 300px;
+    margin-top: 50px;
+    /*Baja la imagen, el bottom da espacio con lo que hay abajo*/
+    margin-right: 100px;
+}
+
+.containermejoresfrutas {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+    padding: 15px;
+    margin: 80px 0;
+}
+
+.linkmejoresfrutas {
+    display: inline-block;
+    color: white;
+    background-color: #3CB815;
+    border-radius: 35px;
+    padding: 15px 35px; /* aumenta el tamaño visual */
+    text-decoration: none;
+    margin-top: 20px;
+}
+
+.containerprincipalcaracteriza {
+    display: flex;
+    flex-direction: column; /* Título arriba, íconos abajo */
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    gap: 50px;
+}
+
+.containercaracteristicas {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.containercaracteristica {
+    background-color: #fff6f5;
+    padding: 20px;
+    text-align: center;
+}
+
+.linkcaracteristica {
+    border: 2px solid;
+    border-color: #3CB815;
+    border-radius: 20px;
+    padding: 10px;
+}
+
+/* Contenedor del header y los botones */
+.sectioncontainer {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 30px 0;
+}
+
+.section-header-productos{
+    padding-left: 130px;
+}
+
+.contenedorbotones {
+    margin-left: 360px;
+    margin-top: 75px;
+}
+
+/* Estilo de la lista como “botones” */
+ul.listabotones {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+ul.listabotones li .otrosbotones {
+    display: inline-block;
+    padding: 10px 20px;
+    border: 2px solid #3CB815;
+    color: white;
+    text-decoration: none;
+    color: black;
+}
+
+ul.listabotones li .otrosbotones:hover{
+    background-color: #3CB815;
+    color: white;
+}
+
+.tarjetas {
+    display: flex;
+    flex-wrap: wrap; /* permite que los elementos bajen a otra línea */
+    justify-content: center;
+    gap: 20px;
+}
+
+.shadow{
+    box-shadow: 10px 5px 5px black;
+    border: 1px solid #cdcdcd;
+    margin-bottom: 30px;
+}
+
+.detalles {
+    display: flex;
+    justify-content: center;
+}
+
+.detalles small {
+    border: 1px solid #cdcdcd;
+    width: 50%;
+    text-align: center;
+}
+
+.containerheader {
+    display: flex;
+    justify-content: center;
+}
+
+.precio {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 40px;
+}
+
+.nombre {
+    color: #111111;
+}
+
+.valor {
+    color: #3CB815;
+}
+
+.titulonuestrasfincas {
+    color: white;
+}
+
+.nuestrasfincas {
+    background-color: #3CB815;
+    color: white;
+    padding: 70px;
+    display: flex; /* usamos Flexbox */
+    justify-content: space-between; /* texto a la izq, botón a la der */
+    align-items: center; /* centra verticalmente el botón */
+    gap: 40px; /* espacio entre texto y botón */
+}
+
+.containernuestrasfincas {
+    padding: 15px 0px;
+}
+
+.ingresarnuestrasfincas {
+    background-color: #F65005;
+    width: 140px;
+    height: 50px;
+    border-radius: 40px;
+    display: flex; /* centra el texto del botón */
+    justify-content: center;
+    align-items: center;
+    margin-right: 80px;
+}
+
+.ingresarnuestrasfincas a {
+    color: white;
+    text-decoration: none;
+}
+
+.containerfooter {
+    background-color: #111111;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start; /* alinea el contenido arriba */
+    padding: 40px 40px;
+    gap: 40px;
+}
+
+.containerfooter .accesosrapidos a {
+    display: block;
+    color: #6f6f6f;
+    text-decoration: none;
+    margin-bottom: 5px;
+}
+
+.containerfooter>div {
+    min-width: 250px; /* evita que se achiquen demasiado */
+    display: flex;
+    flex-direction: column;  /* para alinear título y texto verticalmente */
+    align-items: flex-start; /* cada columna ocupa el mismo ancho */
+}
+
+/* Logo + descripción */
+.textofooter h1 {
+    margin-bottom: 10px;
+}
+
+/* Dirección */
+.direccion h4 {
+    margin-bottom: 10px;
+}
+
+/* Accesos rápidos */
+.accesosrapidos {
+    align-items: flex-start;
+}
+
+.accesosrapidos h4 {
+    margin-bottom: 10px;
+}
+
+.accesosrapidos a {
+    display: block;
+    color: #6f6f6f;
+    text-decoration: none;
+    margin-bottom: 5px;
+    padding-left: 0;
+    /* elimina padding de .btn-link */
+}
+
+.accesosrapidos a:hover {
+    text-decoration: underline;
+}
+
+.containerfooter {
+    align-items: stretch;
+    /* hace que las tres columnas midan igual altura */
+}
+
+.containerfooter h4 {
+    color: white;
+}
+
+.containerfooter p {
+    color: #6f6f6f;
+}
